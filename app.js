@@ -217,6 +217,10 @@ const goalsTotal =
 
     alert("GOALS calculado: " + goalsTotal);
 
+    alert("pasé goals");
+
+    alert("voy a crear sesion");
+
 const nuevaSesion = {
     fecha: fecha,
     residente: residente,
