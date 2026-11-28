@@ -228,12 +228,15 @@ const nuevaSesion = {
     promedio: promedio,
     goals: goalsTotal + "/25"
 }
+alert("Sesion creada");
+
+alert(JSON.stringify(nuevaSesion));
 
         const sesiones =
             JSON.parse(localStorage.getItem("sesiones")) || [];
 
             alert("Voy a guardar la sesión");
-            
+
         sesiones.push(nuevaSesion);
 
         localStorage.setItem(
