@@ -123,6 +123,8 @@ tarjetaMejorTiempo.textContent =
     cargarSesiones();
 
     botonGuardar.addEventListener("click", () => {
+        
+        alert("Entré al botón");
 
         const residente = document.querySelectorAll("input")[0].value;
         
