@@ -215,6 +215,8 @@ const goal5 =
 const goalsTotal =
     goal1 + goal2 + goal3 + goal4 + goal5;
 
+    alert("GOALS calculado: " + goalsTotal);
+
 const nuevaSesion = {
     fecha: fecha,
     residente: residente,
@@ -230,6 +232,8 @@ const nuevaSesion = {
         const sesiones =
             JSON.parse(localStorage.getItem("sesiones")) || [];
 
+            alert("Voy a guardar la sesión");
+            
         sesiones.push(nuevaSesion);
 
         localStorage.setItem(
