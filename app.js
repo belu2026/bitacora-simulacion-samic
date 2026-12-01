@@ -196,7 +196,6 @@ const promedio =
         )
       )
     : "-";
-/*
 
     const goal1 =
     Number(document.getElementById("goal1").value) || 0;
@@ -215,14 +214,6 @@ const goal5 =
 
 const goalsTotal =
     goal1 + goal2 + goal3 + goal4 + goal5;
-/*
-
-
-    alert("GOALS calculado: " + goalsTotal);
-
-    alert("pasé goals");
-
-    alert("voy a crear sesion");
 
 const nuevaSesion = {
     fecha: fecha,
@@ -233,16 +224,13 @@ const nuevaSesion = {
     intentos: intentos,
     mejorTiempo: mejorTiempo,
     promedio: promedio,
-    goals: "Pendiente"
-}
-alert("Sesion creada");
+    goals: goalsTotal + "/25"
+};
 
 alert(JSON.stringify(nuevaSesion));
 
         const sesiones =
             JSON.parse(localStorage.getItem("sesiones")) || [];
-
-            alert("Voy a guardar la sesión");
 
         sesiones.push(nuevaSesion);
 
