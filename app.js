@@ -70,7 +70,9 @@ function convertirATotalSegundos(texto) {
 
     if (!texto || texto === "-") return null;
 
-    if (texto.includes(":")) {
+    texto = String(texto);
+
+    if (String(texto).includes(":")) {
 
         const partes = texto.split(":");
 
