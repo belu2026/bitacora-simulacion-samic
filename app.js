@@ -196,6 +196,7 @@ const promedio =
         )
       )
     : "-";
+/*
 
     const goal1 =
     Number(document.getElementById("goal1").value) || 0;
@@ -214,6 +215,8 @@ const goal5 =
 
 const goalsTotal =
     goal1 + goal2 + goal3 + goal4 + goal5;
+/*
+
 
     alert("GOALS calculado: " + goalsTotal);
 
@@ -230,7 +233,7 @@ const nuevaSesion = {
     intentos: intentos,
     mejorTiempo: mejorTiempo,
     promedio: promedio,
-    goals: goalsTotal + "/25"
+    goals: "Pendiente"
 }
 alert("Sesion creada");
 
