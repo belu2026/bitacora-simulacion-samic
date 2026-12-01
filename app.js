@@ -13,7 +13,9 @@ document.addEventListener("DOMContentLoaded", () => {
     const seccionOSATS =
         document.getElementById("seccionOSATS");
 
-    if (ejercicio.startsWith("PSQ")) {
+   alert(ejercicio);
+
+if (ejercicio.startsWith("PSQ")) {
 
         seccionGoals.style.display = "block";
         seccionOSATS.style.display = "none";
