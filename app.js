@@ -289,7 +289,7 @@ const goal5 =
 const goalsTotal =
     goal1 + goal2 + goal3 + goal4 + goal5;
 
-const osats1 =
+    const osats1 =
     Number(document.getElementById("osats1").value) || 0;
 
 const osats2 =
