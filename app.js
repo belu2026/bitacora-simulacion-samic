@@ -2,6 +2,32 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const botonGuardar = document.getElementById("guardarBtn");
     const tabla = document.querySelector("tbody");
+    function actualizarTipoEvaluacion() {
+
+    const ejercicio =
+        document.querySelectorAll("select")[1].value;
+
+    const seccionGoals =
+        document.getElementById("seccionGoals");
+
+    const seccionOSATS =
+        document.getElementById("seccionOSATS");
+
+    if (ejercicio.startsWith("PSQ")) {
+
+        seccionGoals.style.display = "block";
+        seccionOSATS.style.display = "none";
+
+    } else {
+
+        seccionGoals.style.display = "none";
+        seccionOSATS.style.display = "block";
+
+    }
+}
+document.querySelectorAll("select")[1]
+    .addEventListener("change", actualizarTipoEvaluacion);
+
     function actualizarGoals() {
 
     const goal1 =
@@ -69,6 +95,8 @@ document.getElementById("osats4").addEventListener("input", actualizarOSATS);
 document.getElementById("osats5").addEventListener("input", actualizarOSATS);
 document.getElementById("osats6").addEventListener("input", actualizarOSATS);
 document.getElementById("osats7").addEventListener("input", actualizarOSATS);
+
+actualizarTipoEvaluacion();
 
     function cargarSesiones() {
 
