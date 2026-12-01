@@ -328,6 +328,9 @@ if (ejercicio.startsWith("PSQ")) {
 
 }
 
+const debriefing =
+    document.getElementById("debriefing").value;
+
 const nuevaSesion = {
     fecha: fecha,
     residente: residente,
@@ -338,6 +341,7 @@ const nuevaSesion = {
     mejorTiempo: mejorTiempo,
     promedio: promedio,
     goals: resultadoEvaluacion
+    debriefing: debriefing,
 };
 
 alert(JSON.stringify(nuevaSesion));
