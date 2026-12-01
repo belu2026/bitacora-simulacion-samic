@@ -289,6 +289,45 @@ const goal5 =
 const goalsTotal =
     goal1 + goal2 + goal3 + goal4 + goal5;
 
+onst osats1 =
+    Number(document.getElementById("osats1").value) || 0;
+
+const osats2 =
+    Number(document.getElementById("osats2").value) || 0;
+
+const osats3 =
+    Number(document.getElementById("osats3").value) || 0;
+
+const osats4 =
+    Number(document.getElementById("osats4").value) || 0;
+
+const osats5 =
+    Number(document.getElementById("osats5").value) || 0;
+
+const osats6 =
+    Number(document.getElementById("osats6").value) || 0;
+
+const osats7 =
+    Number(document.getElementById("osats7").value) || 0;
+
+const osatsTotal =
+    osats1 + osats2 + osats3 +
+    osats4 + osats5 + osats6 + osats7;   
+
+let resultadoEvaluacion;
+
+if (ejercicio.startsWith("PSQ")) {
+
+    resultadoEvaluacion =
+        "GOALS " + goalsTotal + "/25";
+
+} else {
+
+    resultadoEvaluacion =
+        "OSATS " + osatsTotal + "/35";
+
+}
+
 const nuevaSesion = {
     fecha: fecha,
     residente: residente,
@@ -298,7 +337,7 @@ const nuevaSesion = {
     intentos: intentos,
     mejorTiempo: mejorTiempo,
     promedio: promedio,
-    goals: goalsTotal + "/25"
+    goals: resultadoEvaluacion
 };
 
 alert(JSON.stringify(nuevaSesion));
