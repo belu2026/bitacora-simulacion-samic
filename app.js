@@ -25,11 +25,50 @@ document.addEventListener("DOMContentLoaded", () => {
     document.getElementById("goalsTotal").textContent =
         "GOALS TOTAL: " + total + "/25";
 }
+function actualizarOSATS() {
+
+    const osats1 =
+        Number(document.getElementById("osats1").value) || 0;
+
+    const osats2 =
+        Number(document.getElementById("osats2").value) || 0;
+
+    const osats3 =
+        Number(document.getElementById("osats3").value) || 0;
+
+    const osats4 =
+        Number(document.getElementById("osats4").value) || 0;
+
+    const osats5 =
+        Number(document.getElementById("osats5").value) || 0;
+
+    const osats6 =
+        Number(document.getElementById("osats6").value) || 0;
+
+    const osats7 =
+        Number(document.getElementById("osats7").value) || 0;
+
+    const total =
+        osats1 + osats2 + osats3 +
+        osats4 + osats5 + osats6 + osats7;
+
+    document.getElementById("osatsTotal").textContent =
+        "OSATS TOTAL: " + total + "/35";
+}
+
 document.getElementById("goal1").addEventListener("input", actualizarGoals);
 document.getElementById("goal2").addEventListener("input", actualizarGoals);
 document.getElementById("goal3").addEventListener("input", actualizarGoals);
 document.getElementById("goal4").addEventListener("input", actualizarGoals);
 document.getElementById("goal5").addEventListener("input", actualizarGoals);
+
+document.getElementById("osats1").addEventListener("input", actualizarOSATS);
+document.getElementById("osats2").addEventListener("input", actualizarOSATS);
+document.getElementById("osats3").addEventListener("input", actualizarOSATS);
+document.getElementById("osats4").addEventListener("input", actualizarOSATS);
+document.getElementById("osats5").addEventListener("input", actualizarOSATS);
+document.getElementById("osats6").addEventListener("input", actualizarOSATS);
+document.getElementById("osats7").addEventListener("input", actualizarOSATS);
 
     function cargarSesiones() {
 
