@@ -143,13 +143,10 @@ actualizarTipoEvaluacion();
 tarjetaSesiones.textContent = 
       sesionesFiltradas.length;
 const objetivos =
-     sesionesFiltradas.filter(s =>;
-    
-    if (!s.estado) return false;
-
-        return s.estado.includes("Competente");
-
-    }).length;
+    sesionesFiltradas.filter(s =>
+        s.estado &&
+        s.estado.includes("Competente")
+    ).length;
 
 document.getElementById(
     "objetivosAlcanzados"
