@@ -115,13 +115,7 @@ actualizarTipoEvaluacion();
 
         tabla.innerHTML = "";
 
-        sesiones
-        .filter(sesion =>
-            sesion.residente
-               .toLowerCase()
-               .includes(filtro)
-        )
-        .forEach((sesion) => {
+        sesionesFiltradas.forEach((sesion) => {
 
             const fila = document.createElement("tr");
 
