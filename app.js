@@ -210,6 +210,9 @@ if (sesionesGOALS.length > 0) {
         (suma / sesionesGOALS.length).toFixed(1);
 }
 
+document.getElementById("goalsPromedio")
+    .textContent = promedioGOALS;
+
         const tarjetaMejorTiempo = sesionesFiltradas
     document.getElementById("mejorTiempoGlobal");
 
