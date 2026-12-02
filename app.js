@@ -120,6 +120,7 @@ actualizarTipoEvaluacion();
          <td>${sesion.promedio || "-"}</td>
          <td>${sesion.goals}</td>
          <td>${sesion.estado || "-"}</td>
+         <td>${sesion.debriefing || "-"}</td>
          `;
 
             tabla.appendChild(fila);
