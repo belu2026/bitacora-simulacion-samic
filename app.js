@@ -152,7 +152,7 @@ document.getElementById(
     "objetivosAlcanzados"
 ).textContent = objetivos;
 
-const sesionesOSATS =  sesionesFiltradas.filter(
+const sesionesOSATS =  sesionesFiltradas.filter(s =>
     s.goals &&
     s.goals.startsWith("OSATS")
 );
