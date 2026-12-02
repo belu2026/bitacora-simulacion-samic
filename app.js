@@ -210,7 +210,7 @@ if (sesionesGOALS.length > 0) {
 document.getElementById("goalsPromedio")
     .textContent = promedioGOALS;
 
-        const tarjetaMejorTiempo = sesionesFiltradas
+        const tarjetaMejorTiempo = 
     document.getElementById("mejorTiempoGlobal");
 
 function convertirATotalSegundos(texto) {
