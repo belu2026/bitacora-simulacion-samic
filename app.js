@@ -256,13 +256,14 @@ tarjetaMejorTiempo.textContent =
         
         alert("Entré al botón");
 
-        const residente = document.querySelectorAll("input")[0].value;
+        const residente =
+            document.getElementById("residente").value;
         
         const anio =
             document.querySelectorAll("select")[0].value;
 
         const instructor =
-            document.querySelectorAll("input")[1].value;
+            document.getElementById("instructor").value;
         
             const fecha =
             document.querySelector("input[type='date']").value;
