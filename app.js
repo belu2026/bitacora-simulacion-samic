@@ -140,9 +140,10 @@ actualizarTipoEvaluacion();
         const tarjetaSesiones =
     document.getElementById("totalSesiones");
 
-tarjetaSesiones.textContent = sesionesFiltradas.length;
+tarjetaSesiones.textContent = 
+      sesionesFiltradas.length;
 const objetivos =
-    sesiones.filter(s => {
+     sesionesFiltradas.filter(s =>
 
         if (!s.estado) return false;
 
@@ -154,7 +155,7 @@ document.getElementById(
     "objetivosAlcanzados"
 ).textContent = objetivos;
 
-const sesionesOSATS = sesiones.filter(s =>
+const sesionesOSATS =  sesionesFiltradas.filter(
     s.goals &&
     s.goals.startsWith("OSATS")
 );
@@ -183,7 +184,33 @@ if (sesionesOSATS.length > 0) {
 document.getElementById("osatsPromedio")
     .textContent = promedioOSATS;
 
-        const tarjetaMejorTiempo =
+const sesionesGOALS = sesionesFiltradas.filter(s =>
+    s.goals &&
+    s.goals.startsWith("GOALS")
+);
+
+let promedioGOALS = 0;
+
+if (sesionesGOALS.length > 0) {
+
+    const suma = sesionesGOALS.reduce((acc, sesion) => {
+
+        const valor =
+            parseInt(
+                sesion.goals
+                    .replace("GOALS ", "")
+                    .split("/")[0]
+            );
+
+        return acc + valor;
+
+    }, 0);
+
+    promedioGOALS =
+        (suma / sesionesGOALS.length).toFixed(1);
+}
+
+        const tarjetaMejorTiempo = sesionesFiltradas
     document.getElementById("mejorTiempoGlobal");
 
 function convertirATotalSegundos(texto) {
