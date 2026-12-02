@@ -340,7 +340,7 @@ const nuevaSesion = {
     intentos: intentos,
     mejorTiempo: mejorTiempo,
     promedio: promedio,
-    goals: resultadoEvaluacion
+    goals: resultadoEvaluacion,
     debriefing: debriefing,
 };
 
