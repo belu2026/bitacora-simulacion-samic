@@ -143,6 +143,35 @@ document.getElementById(
     "objetivosAlcanzados"
 ).textContent = objetivos;
 
+const sesionesOSATS = sesiones.filter(s =>
+    s.goals &&
+    s.goals.startsWith("OSATS")
+);
+
+let promedioOSATS = 0;
+
+if (sesionesOSATS.length > 0) {
+
+    const suma = sesionesOSATS.reduce((acc, sesion) => {
+
+        const valor =
+            parseInt(
+                sesion.goals
+                    .replace("OSATS ", "")
+                    .split("/")[0]
+            );
+
+        return acc + valor;
+
+    }, 0);
+
+    promedioOSATS =
+        (suma / sesionesOSATS.length).toFixed(1);
+}
+
+document.getElementById("osatsPromedio")
+    .textContent = promedioOSATS;
+
         const tarjetaMejorTiempo =
     document.getElementById("mejorTiempoGlobal");
 
