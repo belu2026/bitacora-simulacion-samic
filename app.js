@@ -119,6 +119,7 @@ actualizarTipoEvaluacion();
          <td>${sesion.mejorTiempo || "-"}</td>
          <td>${sesion.promedio || "-"}</td>
          <td>${sesion.goals}</td>
+         <td>${sesion.estado || "-"}</td>
          `;
 
             tabla.appendChild(fila);
@@ -327,6 +328,27 @@ if (ejercicio.startsWith("PSQ")) {
         "OSATS " + osatsTotal + "/35";
 
 }
+let estado;
+
+if (
+    ejercicio.startsWith("PSQ") &&
+    goalsTotal >= 20
+) {
+
+    estado = "✅ Competente";
+
+} else if (
+    !ejercicio.startsWith("PSQ") &&
+    osatsTotal >= 28
+) {
+
+    estado = "✅ Competente";
+
+} else {
+
+    estado = "🟡 En progreso";
+
+}
 
 const debriefing =
     document.getElementById("debriefing").value;
@@ -341,6 +363,7 @@ const nuevaSesion = {
     mejorTiempo: mejorTiempo,
     promedio: promedio,
     goals: resultadoEvaluacion,
+    estado: estado,
     debriefing: debriefing,
 };
 
