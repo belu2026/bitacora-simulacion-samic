@@ -107,6 +107,12 @@ actualizarTipoEvaluacion();
           document.getElementById("filtroResidente")?.value
           ?.toLowerCase() || "";
 
+        const sesionesFiltradas = sesiones.filter(sesion =>
+            sesion.residente
+              .toLowerCase()
+              .includes(filtro)
+        );  
+
         tabla.innerHTML = "";
 
         sesiones
@@ -140,7 +146,7 @@ actualizarTipoEvaluacion();
         const tarjetaSesiones =
     document.getElementById("totalSesiones");
 
-tarjetaSesiones.textContent = sesiones.length;
+tarjetaSesiones.textContent = sesionesFiltradas.length;
 const objetivos =
     sesiones.filter(s => {
 
