@@ -234,7 +234,7 @@ function convertirATotalSegundos(texto) {
 
 }
 
-const tiemposValidos = sesiones
+const tiemposValidos = sesionesFiltradas
     .map(s => convertirATotalSegundos(s.mejorTiempo))
     .filter(t => t !== null && !isNaN(t));
 
