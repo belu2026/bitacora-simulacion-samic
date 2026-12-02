@@ -130,6 +130,18 @@ actualizarTipoEvaluacion();
     document.getElementById("totalSesiones");
 
 tarjetaSesiones.textContent = sesiones.length;
+const objetivos =
+    sesiones.filter(s => {
+
+        if (!s.estado) return false;
+
+        return s.estado.includes("Competente");
+
+    }).length;
+
+document.getElementById(
+    "objetivosAlcanzados"
+).textContent = objetivos;
 
         const tarjetaMejorTiempo =
     document.getElementById("mejorTiempoGlobal");
