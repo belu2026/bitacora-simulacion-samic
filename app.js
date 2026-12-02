@@ -103,9 +103,19 @@ actualizarTipoEvaluacion();
         const sesiones =
             JSON.parse(localStorage.getItem("sesiones")) || [];
 
+        const filtro =
+          document.getElementById("filtroResidente")?.value
+          ?.toLowerCase() || "";
+
         tabla.innerHTML = "";
 
-        sesiones.forEach((sesion) => {
+        sesiones
+        .filter(sesion =>
+            sesion.residente
+               .toLowerCase()
+               .includes(filtro)
+        )
+        .forEach((sesion) => {
 
             const fila = document.createElement("tr");
 
