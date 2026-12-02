@@ -143,7 +143,7 @@ actualizarTipoEvaluacion();
 tarjetaSesiones.textContent = 
       sesionesFiltradas.length;
 const objetivos =
-     sesionesFiltradas.filter(s =>
+     sesionesFiltradas.filter(s =>;
     
     if (!s.estado) return false;
 
