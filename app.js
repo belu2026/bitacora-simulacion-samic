@@ -248,6 +248,9 @@ tarjetaMejorTiempo.textContent =
     }
 
     cargarSesiones();
+    document
+    .getElementById("filtroResidente")
+    .addEventListener("input", cargarSesiones);
 
     botonGuardar.addEventListener("click", () => {
         
