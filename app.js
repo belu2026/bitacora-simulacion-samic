@@ -145,7 +145,7 @@ tarjetaSesiones.textContent =
 const objetivos =
      sesionesFiltradas.filter(s =>
 
-        if (!s.estado) return false;
+if (!s.estado) return false;
 
         return s.estado.includes("Competente");
 
